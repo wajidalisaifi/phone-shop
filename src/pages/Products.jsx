@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { getData } from '../context/DataContext'
 import Filtersection from '../component/Filtersection'
-import Loading from '../assets/Loading1.webm'
+import Loading from '../assets/loading1.webm'
 import ProductCard from '../component/ProductCard'
 import Pagination from '../component/Pagination'
 import found from '../assets/found.png'
